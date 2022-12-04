@@ -8,6 +8,7 @@
 ### Files, Macros, Constants
 
 Use lower snake case for files, upper snake case for macros, constants, and enum litterals.
+File extensions are `.h` for header files, `.tpp` for template implementations, `.cpp` for source files. 
 
 ### CamelCase
 
