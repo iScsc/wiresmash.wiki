@@ -1,20 +1,30 @@
 # Code conventions
 
 ## Pointers
-`*` goes next to the type of the variable, not the name.
+`*` goes next to the **type of the variable**, not the name.
+```cpp
+int *a; // bad
+int* b; // good
+```
 
 ## Naming
 
 ### Files, Macros, Constants
 
-Use lower snake case for files, upper snake case for macros, constants, and enum litterals.
-File extensions are `.h` for header files, `.tpp` for template implementations, `.cpp` for source files. 
+Use `lower_snake_case` for **files**, `UPPER_SNAKE_CASE` for **macros, constants, and enum litterals**.  
+File extensions are `.h` for header files, `.tpp` for template implementations, `.cpp` for source files.
+```cpp
+# sourceCode.cpp              // bad
+# source_code.cpp             // good
+
+#define usefull_macro {...}   // bad
+#define USEFULL_MACRO {...}   // good
+```
 
 ### CamelCase
 
-For everything else but `Class`, use lowerCamelCase. `Class`, and by extension `enum` and `struct` sould use UpperCamelCase. 
+For everything else but `class`, use lowerCamelCase. `class` (and by extension `enum` and `struct`) should use UpperCamelCase.  
 For `typedef` of templates, use the same as the template parameter.
-Example:
 ```cpp
 struct myStruct{ int a; } typedef MyStruct;
 
