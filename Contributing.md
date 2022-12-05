@@ -12,8 +12,8 @@ File extensions are `.h` for header files, `.tpp` for template implementations, 
 
 ### CamelCase
 
-For everything else but Classes, use lowerCamelCase. Classes, and by extension enums and struct sould use UpperCamelCase. 
-For typedefs of templates, use the same as the template parameter.
+For everything else but `Class`, use lowerCamelCase. `Class`, and by extension `enum` and `struct` sould use UpperCamelCase. 
+For `typedef` of templates, use the same as the template parameter.
 Example:
 ```cpp
 struct myStruct{ int a; } typedef MyStruct;
