@@ -4,7 +4,7 @@ Try to address first and foremost issues with high priority, or stuff specified 
 
 Beginners, you can have a look at [issues labelled with "good first issue"](https://github.com/iScsc/wiresmash/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22).
 
-Do not forget to read the documentation section before submitting any code, and the variable naming section of coding conventions!
+Do not forget to read the documentation section before submitting any code, and at least the variable naming section of coding conventions!
 
 ## Issues, feature requests
 
