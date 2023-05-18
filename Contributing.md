@@ -46,7 +46,7 @@ See the project page for wiresmash [here](https://github.com/orgs/iScsc/projects
 
 # Code conventions
 
-SOON: formatting will be handled by some sort of formatting, either as a Github action or a pre/post-commit/push hook. While we wait for this, here are some formatting guidelines:
+Formatting is handled by `clang-format`. It is strongly advised that you format code as you go (ie before pushing), or in one batch before making a PR. Unformatted code will not pass Github actions checks.
 
 ## Variable naming
 
@@ -55,20 +55,6 @@ Try to use explicit variable names. Try to avoid abbreviating.
 Clarity is more important than having short variable names, as most people can use auto-completion anyway. Some abbreviation are okay, such as using `p_` or `p` or anything of the like before a pointer, or `physics` as `phx`. Generally speaking, abbreviations that are consistents among the codebase are okay. If you really want to abbreviate something, try to do so by removing all vowels, for example: `inputHandler` can become `inpHdl`.
 
 Avoid obscure abbreviations such as `u_m` instead of `universe_master` for example, or naming a bunch of integer parameters `a, b, c, d` instead of what they are.
-
-## Include order
-
-Try to order includes in the following fashion:
-1. `std` include
-2. Library includes, such as `#include <SFML/xxx.hpp>`
-3. Wiresmash-related includes. Group them by module/folder. 
-
-## Pointers
-`*` goes next to the **type of the variable**, not the name.
-```cpp
-int *a; // bad
-int* b; // good
-```
 
 ## Naming
 
