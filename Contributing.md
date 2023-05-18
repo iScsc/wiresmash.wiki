@@ -46,7 +46,7 @@ See the project page for wiresmash [here](https://github.com/orgs/iScsc/projects
 
 # Code conventions
 
-Formatting is handled by `clang-format`. It is strongly advised that you format code as you go (ie before pushing), or in one batch before making a PR. Unformatted code will not pass Github actions checks.
+Formatting is handled by `clang-format`. It is strongly advised that you format code as you go (ie before pushing), or in one batch before making a PR. Unformatted code will not pass Github actions checks. More information on how to call clang-format, and setuping the provided pre-push/pre-commit hook can be found in `CONTRIBUTING.md`.
 
 ## Variable naming
 
